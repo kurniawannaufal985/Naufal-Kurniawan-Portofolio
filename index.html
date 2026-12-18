@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naufal Kurniawan - Portofolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="particles-js"></section>
+
+    <header>
+        <nav>
+            <a href="#home" class="nav-brand" onclick="tutupMenu()">
+                <span class="brand-dot"></span> NAUFAL.K
+            </a>
+            <button class="mobile-toggle" id="menuToggle" aria-label="Buka menu navigasi" onclick="toggleMenu()">
+                MENU
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" onclick="tutupMenu()" class="active">Beranda</a></li>
+                <li><a href="#tentang" onclick="tutupMenu()">Tentang</a></li>
+                <li><a href="#pengalaman" onclick="tutupMenu()">Pengalaman</a></li>
+                <li><a href="#proyek" onclick="tutupMenu()">Proyek</a></li>
+                <li><a href="#data-diri" onclick="tutupMenu()">Data Diri &amp; Keahlian</a></li>
+                <li><a href="#kontak" onclick="tutupMenu()">Kontak</a></li>
+            </ul>
+            <a href="https://wa.me/6285770924023" target="_blank" rel="noopener noreferrer" class="btn-nav-cta">HUBUNGI SAYA</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+        <section class="container">
+            <section class="hero-grid">
+                <section class="hero-content">
+                    <h1 class="hero-title">
+                        Halo, saya <br><span class="gradient-text" id="typingText"></span><span class="typing-cursor">|</span>
+                    </h1>
+                    <p class="hero-description">
+                        Saya mahasiswa Teknik Informatika dengan latar belakang Multimedia, serta berpengalaman di penerbitan digital, operasional gudang, dan kegiatan sekolah. Saya senang memanfaatkan teknologi untuk membuat solusi praktis yang mempermudah pekerjaan sehari-hari.
+                    </p>
+                    <section class="hero-actions">
+                        <a href="https://wa.me/6285770924023" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                            <i class="fab fa-whatsapp"></i> Hubungi via WhatsApp
+                        </a>
+                        <a href="#pengalaman" onclick="tutupMenu()" class="btn-primary">
+                            Lihat Pengalaman
+                        </a>
+                        <a href="asset/CV_Naufal_Kurniawan_ID.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                            <i class="fas fa-file-pdf"></i> Lihat / Unduh CV
+                        </a>
+                    </section>
+                </section>
+
+                <section class="hero-photo-container foto-animasi-aktif">
+                    <span class="photo-arch-frame">
+                        <img src="asset/foto naufal.png" alt="Naufal Kurniawan" class="hero-img">
+                    </span>
+                </section>
+            </section>
+        </section>
+    </section>
+
+    <section id="tentang">
+        <section class="container grid-2">
+            <section class="glass-card">
+                <span class="section-tag">Sekilas Tentang Saya</span>
+                <h3>Tentang Saya</h3>
+                <p class="about-text">
+                    Saya lulusan SMK jurusan Multimedia tahun 2023. Saat ini saya sedang menempuh kuliah S1 Teknik Informatika di Universitas Indraprasta PGRI (UNINDRA) melalui program kelas karyawan. Pengalaman saya mencakup pembuatan konten digital, operasional gudang, hingga mendukung berbagai kegiatan sekolah. Saya terbiasa bekerja dengan tanggung jawab, disiplin, mudah beradaptasi, dan selalu terbuka untuk belajar hal baru.
+                </p>
+            </section>
+
+            <section class="glass-card">
+                <span class="section-tag">Riwayat Pendidikan</span>
+                <h3>Pendidikan</h3>
+                <ul class="info-list">
+                    <li>
+                        <label>2024 - Sekarang</label>
+                        <span>UNIVERSITAS INDRAPRASTA PGRI (UNINDRA)</span>
+                    </li>
+                    <li>
+                        <label>2020 - 2023</label>
+                        <span>SMK TUNAS BANGSA (DECES)</span>
+                        <span class="edu-sub muted">Multimedia</span>
+                    </li>
+                    <li>
+                        <label>2017 - 2020</label>
+                        <span>SMP IT AL-FADL</span>
+                    </li>
+                    <li>
+                        <label>2011 - 2017</label>
+                        <span>SD ISLAM RAMAH ANAK</span>
+                    </li>
+                </ul>
+            </section>
+        </section>
+    </section>
+
+    <section id="pengalaman">
+        <section class="container">
+            <section class="section-header">
+                <h2 class="section-title">Pengalaman Kerja</h2>
+            </section>
+            <section class="grid-2 grid-pengalaman">
+                <section class="glass-card">
+                    <section class="job-header-flex">
+                        <img src="asset/SD-ISLAM-RAMAH-ANAK.png" alt="SD Islam Ramah Anak" class="company-logo">
+                        <section>
+                            <span class="job-date">27 JUL 2026 – 02 OKT 2026</span>
+                            <h3 class="job-company">SD Islam Ramah Anak</h3>
+                        </section>
+                    </section>
+                    <section class="job-role">Guru TIK</section>
+                    <strong class="job-heading">Yang Saya Kerjakan:</strong>
+                    <ul class="bullet-list">
+                        <li>Menyiapkan dokumen dan materi ajar TIK untuk kebutuhan kelas</li>
+                        <li>Memperbaiki dan menangani kendala jaringan di laboratorium komputer</li>
+                        <li>Memasang serta mengatur jaringan Wi-Fi di seluruh gedung sekolah</li>
+                        <li>Memastikan komputer dan perangkat TIK lainnya siap digunakan untuk belajar</li>
+                    </ul>
+                </section>
+                <section class="glass-card">
+                    <section class="job-header-flex">
+                        <img src="asset/SD-ISLAM-RAMAH-ANAK.png" alt="SD Islam Ramah Anak" class="company-logo">
+                        <section>
+                            <span class="job-date">10 JUL 2024 – 01 DES 2025</span>
+                            <h3 class="job-company">SD Islam Ramah Anak</h3>
+                        </section>
+                    </section>
+                    <section class="job-role">Asisten Guru</section>
+                    <strong class="job-heading">Yang Saya Kerjakan:</strong>
+                    <ul class="bullet-list">
+                        <li>Membantu guru menyiapkan pelajaran dan mendampingi kegiatan kelas sehari-hari</li>
+                        <li>Mendampingi siswa melatih daya pikir dan keterampilan motorik</li>
+                        <li>Ikut menjaga suasana kelas tetap aman, nyaman, dan ramah bagi anak</li>
+                    </ul>
+                </section>
+
+                <section class="glass-card">
+                    <section class="job-header-flex">
+                        <img src="asset/JNT-Express.png" alt="J&amp;T Express DC Simpangan Depok" class="company-logo">
+                        <section>
+                            <span class="job-date">25 MAR 2024 – 28 MEI 2024</span>
+                            <h3 class="job-company">J&amp;T Express DC Simpangan Depok</h3>
+                        </section>
+                    </section>
+                    <section class="job-role">Staf Gudang (Pekerja Harian)</section>
+                    <strong class="job-heading">Yang Saya Kerjakan:</strong>
+                    <ul class="bullet-list">
+                        <li>Menyortir paket dan memastikan tiap kiriman diarahkan ke tujuan yang benar</li>
+                        <li>Mengemas barang dan memindai barcode sesuai prosedur kerja perusahaan</li>
+                        <li>Menjaga catatan tetap rapi agar operasional gudang harian berjalan lancar</li>
+                    </ul>
+                </section>
+
+                <section class="glass-card">
+                    <section class="job-header-flex">
+                        <img src="asset/SPX-Express-Indonesia.png" alt="Shopee SPX Warehouse" class="company-logo">
+                        <section>
+                            <span class="job-date">10 OKT 2023 – 25 DES 2023</span>
+                            <h3 class="job-company">Shopee SPX Warehouse</h3>
+                        </section>
+                    </section>
+                    <section class="job-role">Staf Gudang (Pekerja Harian)</section>
+                    <strong class="job-heading">Yang Saya Kerjakan:</strong>
+                    <ul class="bullet-list">
+                        <li>Menyortir paket dan memastikan tiap kiriman diarahkan ke tujuan yang benar</li>
+                        <li>Mengemas barang dan memindai barcode sesuai prosedur kerja perusahaan</li>
+                        <li>Menjaga catatan tetap rapi agar operasional gudang harian berjalan lancar</li>
+                    </ul>
+                </section>
+                <section class="glass-card">
+                    <section class="job-header-flex">
+                        <img src="asset/Gema-Insani.png" alt="Gema Insani" class="company-logo">
+                        <section>
+                            <span class="job-date">05 SEP 2022 – 28 FEB 2023</span>
+                            <h3 class="job-company">Gema Insani</h3>
+                        </section>
+                    </section>
+                    <section class="job-role">Magang Penerbitan Digital</section>
+                    <strong class="job-heading">Yang Saya Kerjakan:</strong>
+                    <ul class="bullet-list">
+                        <li>Menyiapkan dan merapikan bahan konten digital</li>
+                        <li>Menyunting konten agar siap dipublikasikan</li>
+                        <li>Membuat tata letak (layout) untuk publikasi digital</li>
+                    </ul>
+                </section>
+            </section>
+        </section>
+    </section>
+
+    <section id="proyek">
+        <section class="container">
+            <section class="section-header">
+                <h2 class="section-title">Proyek Web</h2>
+            </section>
+            <section class="project-clean-wrapper">
+                <section class="project-meta-info">
+                    <h3 class="project-title-main">EduTech Kids | Portal eLearning TIK (Kelas 5 &amp; 6)</h3>
+                    <p class="project-subtitle">
+                        Membangun aplikasi web e-learning TIK untuk siswa kelas 5 dan 6 serta guru pengampu. Mendukung portal siswa (progres modul pertemuan 1 sampai 16, kuis dan ujian TIK, rekap presensi, serta panduan Scratch &amp; Canva) dan panel manajemen guru (kelola akun siswa, unggah modul PDF/PPTX, presensi kelas, pembuat kuis PG &amp; essay, hingga koreksi dan rekap nilai).
+                    </p>
+                    <section class="project-tech-stack">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </section>
+                </section>
+                <section class="running-gallery-viewport">
+                    <section class="running-gallery-track running-gallery-track-wide">
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 1.png" alt="Halaman login Portal TIK EduTech Kids (Siswa dan Guru TIK)" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 2.png" alt="Dashboard siswa EduTech Kids dengan progres modul, kuis, dan presensi" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 3.png" alt="Menu utama siswa TIK: modul pertemuan 1 sampai 16, kuis, dan panduan Scratch &amp; Canva" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 4.png" alt="Navigasi sidebar portal siswa EduTech Kids" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 5.png" alt="Portal manajemen Guru TIK beserta biodata dan ringkasan statistik" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 6.png" alt="Modul pengelolaan utama guru: akun siswa, modul TIK, dan daftar hadir" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 7.png" alt="Fitur pembuat kuis TIK dan koreksi rekap nilai siswa" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 8.png" alt="Navigasi sidebar panel Guru TIK EduTech Kids" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 1.png" alt="Halaman login Portal TIK EduTech Kids (Siswa dan Guru TIK)" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 2.png" alt="Dashboard siswa EduTech Kids dengan progres modul, kuis, dan presensi" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 3.png" alt="Menu utama siswa TIK: modul pertemuan 1 sampai 16, kuis, dan panduan Scratch &amp; Canva" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 4.png" alt="Navigasi sidebar portal siswa EduTech Kids" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 5.png" alt="Portal manajemen Guru TIK beserta biodata dan ringkasan statistik" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 6.png" alt="Modul pengelolaan utama guru: akun siswa, modul TIK, dan daftar hadir" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 7.png" alt="Fitur pembuat kuis TIK dan koreksi rekap nilai siswa" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/EDU - 8.png" alt="Navigasi sidebar panel Guru TIK EduTech Kids" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                    </section>
+                </section>
+                <p class="marquee-tip">Arahkan kursor ke galeri untuk menjeda, atau klik gambar untuk memperbesar</p>
+            </section>
+
+            <section class="project-clean-wrapper">
+                <section class="project-meta-info">
+                    <h3 class="project-title-main">Teacher Journal Planner | SD Islam Ramah Anak</h3>
+                    <p class="project-subtitle">
+                        Membangun aplikasi web untuk membantu guru mengurus administrasi harian dalam satu tempat, mulai dari data siswa, absensi, kegiatan kelas, nilai, jurnal refleksi, hingga laporan, sehingga pekerjaan jadi lebih rapi dan mudah dikelola.
+                    </p>
+                    <section class="project-tech-stack">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Google Apps Script</span>
+                    </section>
+                </section>
+                <section class="running-gallery-viewport">
+                    <section class="running-gallery-track">
+                        <span class="running-img-card">
+                            <img src="asset/Journal TC - 1.png" alt="Halaman login guru" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/Journal TC - 2.png" alt="Dashboard Teacher Journal Planner" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/Journal TC - 3.png" alt="Fitur navigasi dan administrasi guru" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        
+                        <span class="running-img-card">
+                            <img src="asset/Journal TC - 1.png" alt="Halaman login guru" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/Journal TC - 2.png" alt="Dashboard Teacher Journal Planner" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                        <span class="running-img-card">
+                            <img src="asset/Journal TC - 3.png" alt="Fitur navigasi dan administrasi guru" class="clickable-image" onclick="bukaGambar(this)">
+                        </span>
+                    </section>
+                </section>
+                <p class="marquee-tip">Arahkan kursor ke galeri untuk menjeda, atau klik gambar untuk memperbesar</p>
+            </section>
+        </section>
+    </section>
+
+    <section id="data-diri">
+        <section class="container">
+            <section class="glass-card">
+                <section class="card-header-row">
+                    <section>
+                        <h3 class="title-no-margin">Data Diri &amp; Keahlian</h3>
+                    </section>
+                </section>
+
+                <section class="grid-2 align-start gap-30">
+                    <section>
+                        <h4 class="sub-card-header">
+                            Data Diri
+                        </h4>
+                        <ul class="info-list">
+                            <li>
+                                <label>Tempat, Tanggal Lahir</label>
+                                <span>Depok, 23 Juli 2005</span>
+                            </li>
+                            <li>
+                                <label>Jenis Kelamin</label>
+                                <span>Laki-laki</span>
+                            </li>
+                            <li>
+                                <label>Status</label>
+                                <span>Belum Menikah</span>
+                            </li>
+                            <li>
+                                <label>Kewarganegaraan</label>
+                                <span>Indonesia</span>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="sub-card-header">
+                            Keahlian
+                        </h4>
+                        
+                        <section>
+                            <strong class="skill-category-label">Keahlian Teknis:</strong>
+                            <section class="skill-tags">
+                                <span class="tag-item">Aplikasi Komputer</span>
+                                <span class="tag-item">Microsoft Office</span>
+                                <span class="tag-item">Desain Grafis &amp; Editing</span>
+                                <span class="tag-item">Entri Data &amp; Administrasi</span>
+                                <span class="tag-item">Pengembangan Web Dasar</span>
+                            </section>
+                        </section>
+
+                        <section class="skill-group-spacer">
+                            <strong class="skill-category-label">Soft Skills:</strong>
+                            <section class="skill-tags">
+                                <span class="tag-item">Komunikasi</span>
+                                <span class="tag-item">Kerja Sama Tim</span>
+                                <span class="tag-item">Mudah Beradaptasi</span>
+                                <span class="tag-item">Disiplin &amp; Etos Kerja Tinggi</span>
+                            </section>
+                        </section>
+                    </section>
+                </section>
+            </section>
+        </section>
+    </section>
+
+    <section id="kontak">
+        <section class="container">
+            <section class="section-header">
+                <h2 class="section-title">Hubungi Saya</h2>
+            </section>
+            <section class="grid-3 contact-grid-wrapper">
+                <a href="https://wa.me/6285770924023" target="_blank" rel="noopener noreferrer" class="glass-card contact-box">
+                    <span class="card-icon icon-no-margin"><i class="fab fa-whatsapp"></i></span>
+                    <section class="contact-details">
+                        <section class="contact-label">TELEPON / WHATSAPP</section>
+                        <section class="contact-value">+62 857-7092-4023</section>
+                    </section>
+                </a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kurniawannaufal985@gmail.com" target="_blank" rel="noopener noreferrer" class="glass-card contact-box">
+                    <span class="card-icon icon-no-margin"><i class="fas fa-envelope"></i></span>
+                    <section class="contact-details">
+                        <section class="contact-label">EMAIL</section>
+                        <section class="contact-value font-sm">kurniawannaufal985@gmail.com</section>
+                    </section>
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Jl.+M.+Nasir+Kp.+Bendungan+No.+109+RT+01+RW+06+Cilodong+Depok,+West+Java" target="_blank" rel="noopener noreferrer" class="glass-card contact-box">
+                    <span class="card-icon icon-no-margin"><i class="fas fa-map-marker-alt"></i></span>
+                    <section class="contact-details">
+                        <section class="contact-label">ALAMAT</section>
+                        <section class="contact-value font-xs">Jl. M. Nasir, Kp. Bendungan No. 109, RT 01/RW 06, Cilodong, Depok, Jawa Barat</section>
+                    </section>
+                </a>
+            </section>
+        </section>
+    </section>
+    <span id="imageModal" class="image-modal" onclick="tutupModalLuar(event)">
+        <span class="modal-close" id="modalClose" onclick="tutupModal()">&times;</span>
+        <img class="modal-content" id="modalImage" alt="Pratinjau proyek">
+        <span id="modalCaption" class="modal-caption"></span>
+    </span>
+    <a href="#home" onclick="tutupMenu()" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">▲</a>
+    <footer>
+        <section class="container">
+            <p>&copy; 2026 Naufal Kurniawan. Hak Cipta Dilindungi.</p>
+        </section>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
